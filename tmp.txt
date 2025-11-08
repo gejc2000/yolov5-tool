@@ -1,0 +1,4 @@
+python export.py --weights runs/train/plug/weights/plug.pt --include onnx
+
+
+

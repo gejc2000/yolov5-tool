@@ -1,0 +1,20 @@
+# YOLOv5 🚀 by Ultralytics, GPL-3.0 license
+# COCO 2017 dataset http://cocodataset.org by Microsoft
+# Example usage: python train.py --data coco.yaml
+# parent
+# ├── yolov5
+# └── datasets
+#     └── coco  ← downloads here
+
+
+# Train/val/test sets as 1) dir: path/to/imgs, 2) file: path/to/imgs.txt, or 3) list: [path/to/imgs1, path/to/imgs2, ..]
+  # dataset root dir
+train: /home/ubuntu/liuting/data/Detection/Headshoulder/Output/quarter_view/yolo_train/train.txt
+val: /home/ubuntu/liuting/data/Detection/Headshoulder/Output/quarter_view/yolo_train/val.txt
+test: /home/ubuntu/liuting/data/Detection/Headshoulder/Output/quarter_view/yolo_train/val.txt
+# Classes
+nc: 1  # number of classes
+names: ['headshoulder']  # class names
+
+
+
